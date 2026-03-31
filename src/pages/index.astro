@@ -1,0 +1,19 @@
+---
+import TestModeWatcher from '../components/TestModeWatcher.svelte';
+import TestBitsUI from '../components/TestBitsUI.svelte';
+import TestRuned from '../components/TestRuned.svelte';
+import TestSonner from '../components/TestSonner.svelte';
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Svelte + Cloudflare Repro</title>
+</head>
+<body>
+  <h1>Svelte + Cloudflare Reproduction</h1>
+  <TestModeWatcher client:load />
+  <TestBitsUI client:load />
+  <TestRuned client:load />
+  <TestSonner client:load />
+</body>
+</html>
